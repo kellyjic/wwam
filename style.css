@@ -1,0 +1,75 @@
+body {
+   text-align: center; 
+}
+.member-content {
+    margin: 20px;
+}
+
+.profile-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.profile-info li {
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.label {
+    list-style: none;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.group-photos {
+    display: flex;
+    gap: 20px;              /* space between images */
+    justify-content: center; /* centers the row */
+    align-items: center;     /* aligns vertically */
+}
+
+.group-photos img {
+    width: auto;   /* or whatever size you want */
+    height: 400px;   /* keeps proportions correct */
+}
+
+.kira .label {
+    background-color: #bdffb8;
+}
+
+.reese .label {
+    background-color: hsl(0, 100%, 86%);
+}
+
+.makayla .label {
+    background-color: hwb(324 72% 0%);
+}
+
+.alex .label {
+    background-color: hwb(152 68% 0%);
+}
+
+.kelly .label {
+    background-color: hwb(56 72% 0%);
+}
+
+
+.nora .label {
+    background-color: hsl(262, 100%, 84%);
+}
+
+
+.daniela .label {
+    background-color: hwb(40 68% 0%);
+}
+
+.mizi .label {
+    background-color: hwb(189 68% 0%);
+}
+
+.tori .label {
+    background-color: #adb9ff;
+}
